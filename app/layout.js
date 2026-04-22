@@ -6,8 +6,8 @@ import { Toaster } from "react-hot-toast";
 const outfit = Outfit({ subsets: ['latin'], weight: ["300", "400", "500"] })
 
 export const metadata = {
-  title: "QuickCart - GreatStack",
-  description: "E-Commerce with Next.js ",
+  title: "QuickCart | Bhuvan",
+  description: "Modern E-Commerce platform built with Next.js and MongoDB.",
 };
 
 export default function RootLayout({ children }) {
