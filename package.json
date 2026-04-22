@@ -1,6 +1,7 @@
 {
-  "name": "ecommerce-inngest",
+  "name": "quick-cart-bhuvan",
   "version": "0.1.0",
+  "description": "A high-performance full-stack e-commerce platform built with Next.js, Clerk, and Inngest.",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",

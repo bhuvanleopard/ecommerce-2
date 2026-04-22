@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# QuickCart | Full-Stack E-Commerce Platform
 
-## Getting Started
+QuickCart is a high-performance, full-stack e-commerce application built with **Next.js**, **React**, and **MongoDB**. It features a robust architecture with background job processing via **Inngest**, secure authentication through **Clerk**, and dynamic image management with **Cloudinary**.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### For Buyers
+- **Modern UI/UX**: Responsive design built with Tailwind CSS.
+- **Product Discovery**: Browse products with ease using optimized search and categories.
+- **Cart Management**: Seamlessly add, remove, and update items in your cart.
+- **Secure Checkout**: Integrated order placement flow.
+- **Order Tracking**: View your purchase history and order status.
+- **User Authentication**: Secure login and profile management via Clerk.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### For Sellers
+- **Seller Dashboard**: Dedicated interface for managing products and orders.
+- **Product Management**: Easily upload, edit, and delete products.
+- **Image Uploads**: Integrated with Cloudinary for fast and reliable image hosting.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Frontend**: Next.js 15, React 19, Tailwind CSS
+- **Backend**: Next.js API Routes (Serverless)
+- **Database**: MongoDB (Mongoose)
+- **Authentication**: Clerk
+- **Background Tasks**: Inngest
+- **Media Management**: Cloudinary
+- **State Management**: React Context API
+- **Tooling**: ESLint, PostCSS
 
-## Learn More
+## ⚙️ Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+### Prerequisites
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Node.js (v18 or higher)
+- MongoDB Atlas account
+- Clerk account
+- Cloudinary account
+- Inngest account
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Installation
 
-## Deploy on Vercel
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/bhuvanleopard/ecommerce-2.git
+   cd ecommerce-2
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3. **Set up environment variables:**
+   Create a `.env` file in the root directory and add the following (refer to `.env.example`):
+   ```env
+   NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=...
+   CLERK_SECRET_KEY=...
+   MONGODB_URI=...
+   INNGEST_SIGNING_KEY=...
+   INNGEST_EVENT_KEY=...
+   CLOUDINARY_CLOUD_NAME=...
+   CLOUDINARY_API_KEY=...
+   CLOUDINARY_API_SECRET=...
+   ```
+
+4. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the results.
+
+## 📄 License
+
+Distributed under the MIT License.
+
+## 🤝 Contact
+
+**Bhuvan** - [cbhuvan08@gmail.com](mailto:cbhuvan08@gmail.com)  
+Project Link: [https://github.com/bhuvanleopard/ecommerce-2](https://github.com/bhuvanleopard/ecommerce-2)
